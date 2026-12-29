@@ -1,0 +1,33 @@
+{
+  "name": "thinking-collapse",
+  "version": "0.1.0",
+  "description": "Collapse the agent's thinking and tool steps into a one-line run summary above the answer (Antigravity / Claude Code style). Review with ctrl+t and ctrl+o.",
+  "license": "MIT",
+  "author": "Mikhail Salnikov (https://github.com/mdsalnikov)",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "thinking",
+    "collapse",
+    "tui",
+    "claude-code"
+  ],
+  "homepage": "https://github.com/mdsalnikov/awesome_pi_packages/tree/main/thinking_collapse#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mdsalnikov/awesome_pi_packages.git",
+    "directory": "thinking_collapse"
+  },
+  "bugs": "https://github.com/mdsalnikov/awesome_pi_packages/issues",
+  "files": [
+    "extensions"
+  ],
+  "pi": {
+    "extensions": ["./extensions/thinking-collapse/index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}

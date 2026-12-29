@@ -1,0 +1,35 @@
+{
+  "name": "subagents",
+  "version": "0.1.0",
+  "description": "Subagents for pi: delegate atomic tasks to child pi processes with their own context; watch and steer them in a dock under the prompt and in a panel (Antigravity / Claude Code style).",
+  "license": "MIT",
+  "author": "Mikhail Salnikov (https://github.com/mdsalnikov)",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "subagents",
+    "delegation",
+    "multi-agent",
+    "tui",
+    "claude-code"
+  ],
+  "homepage": "https://github.com/mdsalnikov/awesome_pi_packages/tree/main/subagents#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mdsalnikov/awesome_pi_packages.git",
+    "directory": "subagents"
+  },
+  "bugs": "https://github.com/mdsalnikov/awesome_pi_packages/issues",
+  "files": [
+    "extensions",
+    "agents"
+  ],
+  "pi": {
+    "extensions": ["./extensions/subagents/index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
